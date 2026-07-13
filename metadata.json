@@ -1,0 +1,6 @@
+{
+  "name": "CUANKU",
+  "description": "Aplikasi keuangan fintech modern dan responsif untuk mengelola pemasukan, pengeluaran, kategori, dan laporan keuangan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
